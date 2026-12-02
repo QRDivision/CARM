@@ -1,0 +1,11 @@
+{
+  "beta": 0.03,
+  "eta": 2.0,
+  "share": 0.02,
+  "audit_window": 4,
+  "audit_threshold": 0.2,
+  "epsilon": 0.05,
+  "horizon": 128,
+  "long_window": 64,
+  "expert_stages": [0.08, 0.23, 0.7]
+}
