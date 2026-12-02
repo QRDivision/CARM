@@ -27,6 +27,8 @@ gate enforces `min_t (1/t) * sum_{s<=t} p_s^T A e_{b_s} >= -epsilon` by construc
 ## Installation
 
 ```bash
+git clone https://github.com/QRDivision/CARM.git
+cd CARM
 python -m pip install -r requirements.txt
 ```
 

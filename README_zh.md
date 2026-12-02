@@ -24,6 +24,8 @@ safe-vertex / SPS 响应、贝叶斯策略复用及其增长库变体）以及�
 ## 安装
 
 ```bash
+git clone https://github.com/QRDivision/CARM.git
+cd CARM
 python -m pip install -r requirements.txt
 ```
 
