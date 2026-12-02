@@ -7,11 +7,6 @@ combined by full-information reward weighting, and the resulting mixture is depl
 through a cumulative-credit gate that keeps the realised cumulative conditional reward
 above a prescribed floor at every prefix.
 
-This repository contains the proposed method only. The comparison methods evaluated in
-the paper (Hedge, action-level fixed share, safe-vertex / SPS responses, Bayesian policy
-reuse and its growing-library variant) and all experimental data are intentionally not
-included.
-
 ## Method at a glance
 
 | Stage | What it does |
